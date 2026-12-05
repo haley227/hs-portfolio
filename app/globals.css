@@ -2,24 +2,91 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
+@layer base {
+  :root {
+    --paper: 247 245 240;
+    --surface: 239 236 229;
+    --ink: 26 26 24;
+    --muted: 92 90 85;
+    --line: 217 213 204;
+    --accent: 180 71 43;
+    color-scheme: light;
+  }
+
+  .dark {
+    --paper: 20 20 19;
+    --surface: 29 29 27;
+    --ink: 238 235 228;
+    --muted: 163 160 151;
+    --line: 48 47 44;
+    --accent: 226 121 90;
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-feature-settings: 'ss01', 'cv11';
+  }
+
+  ::selection {
+    @apply bg-accent text-paper;
+  }
+
+  :focus-visible {
+    @apply rounded-sm outline outline-2 outline-offset-4 outline-accent;
+  }
 }
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
+@layer components {
+  .eyebrow {
+    @apply font-mono text-xs uppercase tracking-[0.18em] text-muted;
+  }
+
+  .link-underline {
+    @apply underline decoration-line decoration-1 underline-offset-[0.25em] transition-colors hover:decoration-accent;
+  }
+
+  /* Placeholder content from app/content.ts — impossible to miss until it's replaced. */
+  .todo {
+    @apply rounded-sm bg-amber-300/20 px-1 outline-dashed outline-1 outline-amber-500;
+  }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rise {
+    animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: calc(var(--i, 0) * 90ms);
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
