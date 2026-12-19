@@ -9,13 +9,14 @@ import { hero, site } from './content';
 const description = `${site.name} is a ${site.title.toLowerCase()} at ${site.company} focused on localization automation, agentic architecture, marketing workflow automation, personalization and experimentation.`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(site.url),
+  // Origin only: Next adds the base path (e.g. /hs-portfolio on GitHub Pages) to image URLs itself.
+  metadataBase: new URL(new URL(site.url).origin),
   title: `${site.name} | ${hero.eyebrow}`,
   description,
   openGraph: {
     title: site.name,
     description,
-    url: '/',
+    url: site.url,
     siteName: site.name,
     type: 'profile',
   },
