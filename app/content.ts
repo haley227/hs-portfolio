@@ -107,56 +107,74 @@ export const experience: Job[] = [
   {
     company: 'Klaviyo',
     url: 'https://www.klaviyo.com',
-    location: 'TODO: Boston, MA / Remote',
+    location: 'Boston, MA / Remote',
     roles: [
-      { title: 'Senior Frontend Engineer', start: 'TODO: Mon YYYY', end: 'Present' },
-      { title: 'Software Engineer II', start: 'TODO: Mon YYYY', end: 'TODO: Mon YYYY' },
+      { title: 'Senior Frontend Engineer', start: 'December 2025', end: 'Present' },
+      { title: 'Software Engineer II', start: 'December 2024', end: 'December 2025' },
     ],
-    summary: 'TODO: One sentence on your team or product area at Klaviyo.',
+    summary: 'Building the frontend systems that let marketing teams experiment, personalize and ship in every language.',
     highlights: [
-      'TODO: Your biggest win, ideally with a number. For example: "Built X, cutting Y from Z days to N hours."',
-      'TODO: A system you designed or led, e.g. localization or agentic work.',
-      'TODO: Scope and influence, e.g. mentoring, cross-team standards, a migration you drove.',
+      'Built localization infrastructure that lets marketing teams ship in every language without manual hand-offs.',
+      'Designed and led the agentic architecture that lets marketing teams use AI to plan, call tools and hand work back to people.',
+      'Mentored junior engineers and interns, and drove cross-team standards for localization and agentic work.',
     ],
-    stack: ['TypeScript', 'React', 'TODO: add the tools you use'],
+    stack: ['TypeScript', 'React', 'Next.js', 'Tailwind CSS', 'Shadcn UI', 'Supabase', 'Vercel', 'Framer Motion', 'React Query', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router'],
   },
   {
     company: 'Cro Metrics',
     url: 'https://crometrics.com',
-    roles: [{ title: 'TODO: Your title', start: 'Mar 2022', end: 'TODO: Mon YYYY' }],
+    roles: [{ title: 'Senior Frontend Engineer', start: 'March 2022', end: 'December 2024' }],
     summary:
-      'TODO: One sentence. For example: "Built A/B tests and personalization campaigns for clients in e-commerce and SaaS."',
+      'Built A/B tests and personalization campaigns for clients in e-commerce and SaaS.',
     highlights: [
-      'TODO: A highlight, e.g. how many experiments you shipped, or a notable client result.',
-      'TODO: A second highlight, e.g. tooling you built that sped up test development.',
+      'Shipped A/B tests and personalization campaigns for clients in e-commerce and SaaS.',
+      'Built tooling that sped up test development.',
+      'Mentored junior engineers and interns, and drove cross-team standards for A/B testing and personalization.',
     ],
-    stack: ['JavaScript', 'TODO: e.g. Optimizely, VWO, Google Optimize'],
+    stack: ['JavaScript', 'React', 'Next.js', 'Tailwind CSS', 'Shadcn UI', 'Supabase', 'Vercel', 'Framer Motion', 'React Query', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router'],
   },
 ];
 
 export const projects: Project[] = [
   {
-    name: 'TODO: Project name',
-    context: 'TODO: Klaviyo / Personal',
-    year: 'TODO: YYYY',
+    name: 'Localization Infrastructure',
+    context: 'Klaviyo',
+    year: '2025',
     description:
-      'TODO: Two sentences. What it is, what you did, and the result. Internal work is fine to describe at a high level.',
-    tags: ['TODO: tech'],
+      'Built localization infrastructure that lets marketing teams ship in every language without manual hand-offs.',
+    tags: ['TypeScript', 'React', 'Next.js', 'Tailwind CSS', 'Shadcn UI', 'Supabase', 'Vercel', 'Framer Motion', 'React Query', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router'],
   },
   {
-    name: 'TODO: Project name',
-    context: 'TODO: Klaviyo / Personal',
-    year: 'TODO: YYYY',
-    description: 'TODO: Two sentences. What it is, what you did, and the result.',
-    tags: ['TODO: tech'],
+    name: 'Agentic Architecture',
+    context: 'Klaviyo',
+    year: '2025',
+    description:
+      'Designed and led the agentic architecture that lets marketing teams use AI to plan, call tools and hand work back to people.',
+    tags: ['TypeScript', 'React', 'Next.js', 'Tailwind CSS', 'Shadcn UI', 'Supabase', 'Vercel', 'Framer Motion', 'React Query', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router'],
   },
   {
-    name: 'TODO: Project name',
-    context: 'TODO: Personal / Open source',
-    year: 'TODO: YYYY',
-    description: 'TODO: Two sentences. Link a repo or live demo if you have one.',
-    tags: ['TODO: tech'],
-    href: 'https://github.com/haley227',
+    name: 'Marketing Workflow Automation',
+    context: 'Klaviyo',
+    year: '2025',
+    description:
+      'Turning repetitive campaign, content and QA steps into reliable tooling so marketers spend their time on ideas instead of process.',
+    tags: ['TypeScript', 'React', 'Next.js', 'Tailwind CSS', 'Shadcn UI', 'Supabase', 'Vercel', 'Framer Motion', 'React Query', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router'],
+  },
+  {
+    name: 'Personalization',
+    context: 'Klaviyo',
+    year: '2025',
+    description:
+      'Delivering the right experience to the right audience, from segmentation and targeting logic to fast, flicker-free rendering.',
+    tags: ['TypeScript', 'React', 'Next.js', 'Tailwind CSS', 'Shadcn UI', 'Supabase', 'Vercel', 'Framer Motion', 'React Query', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router'],
+  },
+  {
+    name: 'Experimentation',
+    context: 'Klaviyo',
+    year: '2025',
+    description:
+      'A/B and multivariate testing infrastructure, client- and server-side, built so teams can ship a test in hours and trust the results.',
+    tags: ['TypeScript', 'React', 'Next.js', 'Tailwind CSS', 'Shadcn UI', 'Supabase', 'Vercel', 'Framer Motion', 'React Query', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router', 'React Hook Form', 'React Router'],
   },
 ];
 
